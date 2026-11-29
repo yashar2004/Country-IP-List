@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 05:22:09 UTC
+# Last update: 2026-11-29 04:24:52 UTC
 # Country: RS
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RS&v4_format=prefix
 
@@ -93,6 +93,7 @@
 :do { add address=2a10:3fc0::/29 list=RS-IPv6 } on-error={}
 :do { add address=2a12:cbc0::/29 list=RS-IPv6 } on-error={}
 :do { add address=2a13:a400::/29 list=RS-IPv6 } on-error={}
+:do { add address=2a14:1d80::/29 list=RS-IPv6 } on-error={}
 :do { add address=2a14:bf80::/29 list=RS-IPv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=RS-IPv4]

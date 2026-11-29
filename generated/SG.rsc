@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 05:22:09 UTC
+# Last update: 2026-11-29 04:24:52 UTC
 # Country: SG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SG&v4_format=prefix
 
@@ -905,7 +905,6 @@
 :do { add address=103.29.68.0/22 list=SG-IPv4 } on-error={}
 :do { add address=103.29.106.0/23 list=SG-IPv4 } on-error={}
 :do { add address=103.29.108.0/22 list=SG-IPv4 } on-error={}
-:do { add address=103.30.32.0/22 list=SG-IPv4 } on-error={}
 :do { add address=103.30.121.0/24 list=SG-IPv4 } on-error={}
 :do { add address=103.30.215.0/24 list=SG-IPv4 } on-error={}
 :do { add address=103.31.24.0/23 list=SG-IPv4 } on-error={}
@@ -2418,7 +2417,8 @@
 :do { add address=220.232.32.0/19 list=SG-IPv4 } on-error={}
 :do { add address=220.255.0.0/17 list=SG-IPv4 } on-error={}
 :do { add address=220.255.128.0/17 list=SG-IPv4 } on-error={}
-:do { add address=221.120.112.0/21 list=SG-IPv4 } on-error={}
+:do { add address=221.120.112.0/22 list=SG-IPv4 } on-error={}
+:do { add address=221.120.116.0/23 list=SG-IPv4 } on-error={}
 :do { add address=221.120.120.0/21 list=SG-IPv4 } on-error={}
 :do { add address=221.128.64.0/22 list=SG-IPv4 } on-error={}
 :do { add address=221.128.68.0/23 list=SG-IPv4 } on-error={}

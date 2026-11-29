@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 05:22:09 UTC
+# Last update: 2026-11-29 04:24:52 UTC
 # Country: JP
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=JP&v4_format=prefix
 
@@ -1660,6 +1660,7 @@
 :do { add address=103.29.48.0/22 list=JP-IPv4 } on-error={}
 :do { add address=103.29.113.0/24 list=JP-IPv4 } on-error={}
 :do { add address=103.29.176.0/22 list=JP-IPv4 } on-error={}
+:do { add address=103.30.32.0/22 list=JP-IPv4 } on-error={}
 :do { add address=103.30.52.0/22 list=JP-IPv4 } on-error={}
 :do { add address=103.30.164.0/22 list=JP-IPv4 } on-error={}
 :do { add address=103.30.240.0/22 list=JP-IPv4 } on-error={}
@@ -4882,6 +4883,7 @@
 :do { add address=202.232.0.0/14 list=JP-IPv4 } on-error={}
 :do { add address=202.236.0.0/14 list=JP-IPv4 } on-error={}
 :do { add address=202.240.0.0/12 list=JP-IPv4 } on-error={}
+:do { add address=203.8.12.0/22 list=JP-IPv4 } on-error={}
 :do { add address=203.9.176.0/21 list=JP-IPv4 } on-error={}
 :do { add address=203.14.212.0/24 list=JP-IPv4 } on-error={}
 :do { add address=203.17.52.0/24 list=JP-IPv4 } on-error={}
@@ -5521,6 +5523,7 @@
 :do { add address=221.113.0.0/16 list=JP-IPv4 } on-error={}
 :do { add address=221.114.0.0/15 list=JP-IPv4 } on-error={}
 :do { add address=221.116.0.0/14 list=JP-IPv4 } on-error={}
+:do { add address=221.120.118.0/23 list=JP-IPv4 } on-error={}
 :do { add address=221.120.168.0/21 list=JP-IPv4 } on-error={}
 :do { add address=221.121.160.0/20 list=JP-IPv4 } on-error={}
 :do { add address=221.121.176.0/21 list=JP-IPv4 } on-error={}
