@@ -1,4 +1,4 @@
-# Last update: 2026-11-29 04:24:52 UTC
+# Last update: 2026-11-30 04:55:54 UTC
 # Country: MX
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MX&v4_format=prefix
 
@@ -623,8 +623,11 @@
 :do { add address=2806:48a::/32 list=MX-IPv6 } on-error={}
 :do { add address=2806:48b::/32 list=MX-IPv6 } on-error={}
 :do { add address=2806:48c::/32 list=MX-IPv6 } on-error={}
+:do { add address=2806:48d::/32 list=MX-IPv6 } on-error={}
 :do { add address=2806:48e::/32 list=MX-IPv6 } on-error={}
+:do { add address=2806:48f::/32 list=MX-IPv6 } on-error={}
 :do { add address=2806:490::/32 list=MX-IPv6 } on-error={}
+:do { add address=2806:493::/32 list=MX-IPv6 } on-error={}
 :do { add address=2806:1000::/24 list=MX-IPv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=MX-IPv4]

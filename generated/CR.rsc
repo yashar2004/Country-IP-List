@@ -1,4 +1,4 @@
-# Last update: 2026-11-29 04:24:52 UTC
+# Last update: 2026-11-30 04:55:54 UTC
 # Country: CR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CR&v4_format=prefix
 
