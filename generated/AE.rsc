@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:49:39 UTC
+# Last update: 2026-12-02 18:59:16 UTC
 # Country: AE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AE&v4_format=prefix
 
@@ -317,6 +317,7 @@
 :do { add address=2a0d:8bc0::/29 list=AE-IPv6 } on-error={}
 :do { add address=2a0d:9440::/29 list=AE-IPv6 } on-error={}
 :do { add address=2a0d:9940::/29 list=AE-IPv6 } on-error={}
+:do { add address=2a0d:9b00::/32 list=AE-IPv6 } on-error={}
 :do { add address=2a0d:ab80::/32 list=AE-IPv6 } on-error={}
 :do { add address=2a0d:acc0::/29 list=AE-IPv6 } on-error={}
 :do { add address=2a0d:b7c0::/29 list=AE-IPv6 } on-error={}
@@ -893,6 +894,7 @@
 :do { add address=46.243.0.0/21 list=AE-IPv4 } on-error={}
 :do { add address=46.253.140.0/24 list=AE-IPv4 } on-error={}
 :do { add address=49.213.46.0/23 list=AE-IPv4 } on-error={}
+:do { add address=50.93.192.0/20 list=AE-IPv4 } on-error={}
 :do { add address=62.84.96.0/21 list=AE-IPv4 } on-error={}
 :do { add address=62.106.86.0/24 list=AE-IPv4 } on-error={}
 :do { add address=62.122.184.0/24 list=AE-IPv4 } on-error={}
@@ -1856,6 +1858,7 @@
 :do { add address=209.127.214.0/24 list=AE-IPv4 } on-error={}
 :do { add address=209.164.0.0/19 list=AE-IPv4 } on-error={}
 :do { add address=209.237.141.0/24 list=AE-IPv4 } on-error={}
+:do { add address=212.6.41.0/24 list=AE-IPv4 } on-error={}
 :do { add address=212.8.251.0/24 list=AE-IPv4 } on-error={}
 :do { add address=212.34.128.0/20 list=AE-IPv4 } on-error={}
 :do { add address=212.34.144.0/21 list=AE-IPv4 } on-error={}

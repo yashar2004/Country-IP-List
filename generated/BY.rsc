@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:49:39 UTC
+# Last update: 2026-12-02 18:59:16 UTC
 # Country: BY
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BY&v4_format=prefix
 
@@ -93,6 +93,7 @@
 :do { add address=128.65.0.0/18 list=BY-IPv4 } on-error={}
 :do { add address=128.140.240.0/20 list=BY-IPv4 } on-error={}
 :do { add address=134.17.0.0/16 list=BY-IPv4 } on-error={}
+:do { add address=141.133.158.0/23 list=BY-IPv4 } on-error={}
 :do { add address=155.212.244.0/24 list=BY-IPv4 } on-error={}
 :do { add address=164.177.192.0/18 list=BY-IPv4 } on-error={}
 :do { add address=176.60.0.0/16 list=BY-IPv4 } on-error={}

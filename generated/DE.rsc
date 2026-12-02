@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:49:39 UTC
+# Last update: 2026-12-02 18:59:16 UTC
 # Country: DE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DE&v4_format=prefix
 
@@ -2521,7 +2521,6 @@
 :do { add address=2a0d:96c0::/29 list=DE-IPv6 } on-error={}
 :do { add address=2a0d:9700::/32 list=DE-IPv6 } on-error={}
 :do { add address=2a0d:98c0::/29 list=DE-IPv6 } on-error={}
-:do { add address=2a0d:9b00::/32 list=DE-IPv6 } on-error={}
 :do { add address=2a0d:a140::/29 list=DE-IPv6 } on-error={}
 :do { add address=2a0d:a440::/29 list=DE-IPv6 } on-error={}
 :do { add address=2a0d:a740::/29 list=DE-IPv6 } on-error={}
@@ -4796,6 +4795,7 @@
 :do { add address=80.208.255.0/24 list=DE-IPv4 } on-error={}
 :do { add address=80.209.192.0/19 list=DE-IPv4 } on-error={}
 :do { add address=80.209.244.0/22 list=DE-IPv4 } on-error={}
+:do { add address=80.224.178.0/23 list=DE-IPv4 } on-error={}
 :do { add address=80.224.218.0/23 list=DE-IPv4 } on-error={}
 :do { add address=80.224.236.0/23 list=DE-IPv4 } on-error={}
 :do { add address=80.224.252.0/24 list=DE-IPv4 } on-error={}
@@ -6305,6 +6305,7 @@
 :do { add address=94.100.64.0/20 list=DE-IPv4 } on-error={}
 :do { add address=94.100.128.0/20 list=DE-IPv4 } on-error={}
 :do { add address=94.100.240.0/20 list=DE-IPv4 } on-error={}
+:do { add address=94.101.2.0/23 list=DE-IPv4 } on-error={}
 :do { add address=94.101.32.0/20 list=DE-IPv4 } on-error={}
 :do { add address=94.101.99.0/24 list=DE-IPv4 } on-error={}
 :do { add address=94.101.112.0/22 list=DE-IPv4 } on-error={}
@@ -6397,7 +6398,8 @@
 :do { add address=95.129.208.0/21 list=DE-IPv4 } on-error={}
 :do { add address=95.130.0.0/22 list=DE-IPv4 } on-error={}
 :do { add address=95.130.16.0/21 list=DE-IPv4 } on-error={}
-:do { add address=95.130.112.0/22 list=DE-IPv4 } on-error={}
+:do { add address=95.130.112.0/23 list=DE-IPv4 } on-error={}
+:do { add address=95.130.114.0/24 list=DE-IPv4 } on-error={}
 :do { add address=95.130.116.0/23 list=DE-IPv4 } on-error={}
 :do { add address=95.130.118.0/24 list=DE-IPv4 } on-error={}
 :do { add address=95.130.119.0/24 list=DE-IPv4 } on-error={}
@@ -6782,6 +6784,7 @@
 :do { add address=134.255.252.0/22 list=DE-IPv4 } on-error={}
 :do { add address=135.132.144.0/20 list=DE-IPv4 } on-error={}
 :do { add address=135.181.0.0/16 list=DE-IPv4 } on-error={}
+:do { add address=136.148.176.0/24 list=DE-IPv4 } on-error={}
 :do { add address=136.157.0.0/16 list=DE-IPv4 } on-error={}
 :do { add address=136.172.0.0/16 list=DE-IPv4 } on-error={}
 :do { add address=136.199.0.0/16 list=DE-IPv4 } on-error={}
@@ -7187,6 +7190,7 @@
 :do { add address=149.250.0.0/16 list=DE-IPv4 } on-error={}
 :do { add address=150.5.0.0/18 list=DE-IPv4 } on-error={}
 :do { add address=150.237.64.0/23 list=DE-IPv4 } on-error={}
+:do { add address=150.237.112.0/24 list=DE-IPv4 } on-error={}
 :do { add address=150.237.116.0/24 list=DE-IPv4 } on-error={}
 :do { add address=150.237.117.0/24 list=DE-IPv4 } on-error={}
 :do { add address=150.251.96.0/20 list=DE-IPv4 } on-error={}
@@ -9814,7 +9818,6 @@
 :do { add address=192.76.131.0/24 list=DE-IPv4 } on-error={}
 :do { add address=192.76.132.0/24 list=DE-IPv4 } on-error={}
 :do { add address=192.76.134.0/24 list=DE-IPv4 } on-error={}
-:do { add address=192.76.135.0/24 list=DE-IPv4 } on-error={}
 :do { add address=192.76.136.0/24 list=DE-IPv4 } on-error={}
 :do { add address=192.76.137.0/24 list=DE-IPv4 } on-error={}
 :do { add address=192.76.138.0/24 list=DE-IPv4 } on-error={}
@@ -13127,7 +13130,8 @@
 :do { add address=195.138.54.0/24 list=DE-IPv4 } on-error={}
 :do { add address=195.138.55.0/24 list=DE-IPv4 } on-error={}
 :do { add address=195.138.57.0/24 list=DE-IPv4 } on-error={}
-:do { add address=195.138.58.0/23 list=DE-IPv4 } on-error={}
+:do { add address=195.138.58.0/24 list=DE-IPv4 } on-error={}
+:do { add address=195.138.59.0/24 list=DE-IPv4 } on-error={}
 :do { add address=195.138.60.0/24 list=DE-IPv4 } on-error={}
 :do { add address=195.138.61.0/24 list=DE-IPv4 } on-error={}
 :do { add address=195.138.62.0/24 list=DE-IPv4 } on-error={}
@@ -13382,7 +13386,18 @@
 :do { add address=195.250.57.0/24 list=DE-IPv4 } on-error={}
 :do { add address=195.252.128.0/19 list=DE-IPv4 } on-error={}
 :do { add address=195.252.160.0/19 list=DE-IPv4 } on-error={}
-:do { add address=195.253.0.0/17 list=DE-IPv4 } on-error={}
+:do { add address=195.253.0.0/21 list=DE-IPv4 } on-error={}
+:do { add address=195.253.8.0/21 list=DE-IPv4 } on-error={}
+:do { add address=195.253.16.0/22 list=DE-IPv4 } on-error={}
+:do { add address=195.253.20.0/24 list=DE-IPv4 } on-error={}
+:do { add address=195.253.21.0/24 list=DE-IPv4 } on-error={}
+:do { add address=195.253.22.0/23 list=DE-IPv4 } on-error={}
+:do { add address=195.253.24.0/22 list=DE-IPv4 } on-error={}
+:do { add address=195.253.28.0/23 list=DE-IPv4 } on-error={}
+:do { add address=195.253.30.0/24 list=DE-IPv4 } on-error={}
+:do { add address=195.253.31.0/24 list=DE-IPv4 } on-error={}
+:do { add address=195.253.32.0/19 list=DE-IPv4 } on-error={}
+:do { add address=195.253.64.0/18 list=DE-IPv4 } on-error={}
 :do { add address=195.253.128.0/18 list=DE-IPv4 } on-error={}
 :do { add address=195.253.192.0/22 list=DE-IPv4 } on-error={}
 :do { add address=195.253.196.0/24 list=DE-IPv4 } on-error={}
@@ -13477,7 +13492,6 @@
 :do { add address=212.4.224.0/19 list=DE-IPv4 } on-error={}
 :do { add address=212.5.0.0/19 list=DE-IPv4 } on-error={}
 :do { add address=212.6.40.0/24 list=DE-IPv4 } on-error={}
-:do { add address=212.6.41.0/24 list=DE-IPv4 } on-error={}
 :do { add address=212.6.43.0/24 list=DE-IPv4 } on-error={}
 :do { add address=212.6.64.0/19 list=DE-IPv4 } on-error={}
 :do { add address=212.6.96.0/19 list=DE-IPv4 } on-error={}

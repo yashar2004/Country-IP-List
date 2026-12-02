@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:49:39 UTC
+# Last update: 2026-12-02 18:59:16 UTC
 # Country: SZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SZ&v4_format=prefix
 
@@ -27,6 +27,7 @@
 :do { add address=102.36.181.0/24 list=SZ-IPv4 } on-error={}
 :do { add address=102.67.144.0/22 list=SZ-IPv4 } on-error={}
 :do { add address=102.68.48.0/22 list=SZ-IPv4 } on-error={}
+:do { add address=102.200.170.0/24 list=SZ-IPv4 } on-error={}
 :do { add address=102.203.114.0/23 list=SZ-IPv4 } on-error={}
 :do { add address=102.204.96.0/24 list=SZ-IPv4 } on-error={}
 :do { add address=102.209.176.0/22 list=SZ-IPv4 } on-error={}

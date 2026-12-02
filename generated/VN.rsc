@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:49:39 UTC
+# Last update: 2026-12-02 18:59:16 UTC
 # Country: VN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VN&v4_format=prefix
 
@@ -550,6 +550,7 @@
 :do { add address=2001:df7:d580::/48 list=VN-IPv6 } on-error={}
 :do { add address=2001:df7:e6c0::/48 list=VN-IPv6 } on-error={}
 :do { add address=2001:df7:edc0::/48 list=VN-IPv6 } on-error={}
+:do { add address=2001:df7:f240::/48 list=VN-IPv6 } on-error={}
 :do { add address=2001:df7:fd80::/48 list=VN-IPv6 } on-error={}
 :do { add address=2001:ee0::/32 list=VN-IPv6 } on-error={}
 :do { add address=2001:ee1::/32 list=VN-IPv6 } on-error={}
