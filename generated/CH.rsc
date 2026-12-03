@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 18:59:16 UTC
+# Last update: 2026-12-03 22:41:13 UTC
 # Country: CH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CH&v4_format=prefix
 
@@ -3198,7 +3198,6 @@
 :do { add address=193.246.50.0/24 list=CH-IPv4 } on-error={}
 :do { add address=193.246.56.0/22 list=CH-IPv4 } on-error={}
 :do { add address=193.246.60.0/23 list=CH-IPv4 } on-error={}
-:do { add address=193.246.62.0/23 list=CH-IPv4 } on-error={}
 :do { add address=193.246.64.0/19 list=CH-IPv4 } on-error={}
 :do { add address=193.246.96.0/23 list=CH-IPv4 } on-error={}
 :do { add address=193.246.98.0/23 list=CH-IPv4 } on-error={}

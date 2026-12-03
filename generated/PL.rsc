@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 18:59:16 UTC
+# Last update: 2026-12-03 22:41:13 UTC
 # Country: PL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PL&v4_format=prefix
 
@@ -77,6 +77,7 @@
 :do { add address=2001:678:1004::/48 list=PL-IPv6 } on-error={}
 :do { add address=2001:678:1008::/48 list=PL-IPv6 } on-error={}
 :do { add address=2001:678:102c::/48 list=PL-IPv6 } on-error={}
+:do { add address=2001:678:1034::/48 list=PL-IPv6 } on-error={}
 :do { add address=2001:678:103c::/48 list=PL-IPv6 } on-error={}
 :do { add address=2001:678:1044::/48 list=PL-IPv6 } on-error={}
 :do { add address=2001:678:10a4::/48 list=PL-IPv6 } on-error={}

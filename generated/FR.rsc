@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 18:59:16 UTC
+# Last update: 2026-12-03 22:41:13 UTC
 # Country: FR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FR&v4_format=prefix
 
@@ -42,6 +42,7 @@
 :do { add address=2001:678:1360::/48 list=FR-IPv6 } on-error={}
 :do { add address=2001:678:1384::/48 list=FR-IPv6 } on-error={}
 :do { add address=2001:678:138c::/48 list=FR-IPv6 } on-error={}
+:do { add address=2001:678:1434::/48 list=FR-IPv6 } on-error={}
 :do { add address=2001:67c:ec::/48 list=FR-IPv6 } on-error={}
 :do { add address=2001:67c:200::/48 list=FR-IPv6 } on-error={}
 :do { add address=2001:67c:214::/48 list=FR-IPv6 } on-error={}
