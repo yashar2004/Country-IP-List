@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 22:41:13 UTC
+# Last update: 2026-12-04 11:55:44 UTC
 # Country: AO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AO&v4_format=prefix
 
