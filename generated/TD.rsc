@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 11:55:44 UTC
+# Last update: 2026-12-05 05:01:21 UTC
 # Country: TD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TD&v4_format=prefix
 
@@ -20,7 +20,6 @@
 :do { add address=102.211.107.0/24 list=TD-IPv4 } on-error={}
 :do { add address=102.212.248.0/22 list=TD-IPv4 } on-error={}
 :do { add address=102.218.112.0/22 list=TD-IPv4 } on-error={}
-:do { add address=102.220.101.0/24 list=TD-IPv4 } on-error={}
 :do { add address=102.220.196.0/22 list=TD-IPv4 } on-error={}
 :do { add address=102.223.48.0/22 list=TD-IPv4 } on-error={}
 :do { add address=102.223.192.0/22 list=TD-IPv4 } on-error={}

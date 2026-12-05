@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 11:55:44 UTC
+# Last update: 2026-12-05 05:01:21 UTC
 # Country: PH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PH&v4_format=prefix
 
@@ -387,6 +387,7 @@
 :do { add address=2407:dc40::/32 list=PH-IPv6 } on-error={}
 :do { add address=2407:e640::/32 list=PH-IPv6 } on-error={}
 :do { add address=2407:fdc0::/32 list=PH-IPv6 } on-error={}
+:do { add address=2602:f244::/40 list=PH-IPv6 } on-error={}
 :do { add address=2602:f264::/40 list=PH-IPv6 } on-error={}
 :do { add address=2602:f265::/40 list=PH-IPv6 } on-error={}
 :do { add address=2602:f275::/40 list=PH-IPv6 } on-error={}
@@ -424,6 +425,7 @@
 :do { add address=23.167.124.0/24 list=PH-IPv4 } on-error={}
 :do { add address=23.167.228.0/24 list=PH-IPv4 } on-error={}
 :do { add address=23.167.236.0/24 list=PH-IPv4 } on-error={}
+:do { add address=23.168.172.0/24 list=PH-IPv4 } on-error={}
 :do { add address=23.187.40.0/24 list=PH-IPv4 } on-error={}
 :do { add address=27.49.0.0/16 list=PH-IPv4 } on-error={}
 :do { add address=27.50.0.0/22 list=PH-IPv4 } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 11:55:44 UTC
+# Last update: 2026-12-05 05:01:21 UTC
 # Country: LT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LT&v4_format=prefix
 
@@ -1196,7 +1196,6 @@
 :do { add address=109.122.205.0/24 list=LT-IPv4 } on-error={}
 :do { add address=109.122.206.0/24 list=LT-IPv4 } on-error={}
 :do { add address=109.122.207.0/24 list=LT-IPv4 } on-error={}
-:do { add address=109.172.92.0/23 list=LT-IPv4 } on-error={}
 :do { add address=109.205.232.0/21 list=LT-IPv4 } on-error={}
 :do { add address=109.234.74.0/24 list=LT-IPv4 } on-error={}
 :do { add address=109.235.64.0/21 list=LT-IPv4 } on-error={}

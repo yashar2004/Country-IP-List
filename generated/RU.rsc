@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 11:55:44 UTC
+# Last update: 2026-12-05 05:01:21 UTC
 # Country: RU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RU&v4_format=prefix
 
@@ -105,6 +105,7 @@
 :do { add address=2001:678:11d4::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:678:12b0::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:678:13e0::/48 list=RU-IPv6 } on-error={}
+:do { add address=2001:678:143c::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:20::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:84::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:e8::/48 list=RU-IPv6 } on-error={}
@@ -1104,6 +1105,7 @@
 :do { add address=2a06:300::/29 list=RU-IPv6 } on-error={}
 :do { add address=2a06:440::/29 list=RU-IPv6 } on-error={}
 :do { add address=2a06:1300::/29 list=RU-IPv6 } on-error={}
+:do { add address=2a06:1600::/29 list=RU-IPv6 } on-error={}
 :do { add address=2a06:2500::/29 list=RU-IPv6 } on-error={}
 :do { add address=2a06:2680::/29 list=RU-IPv6 } on-error={}
 :do { add address=2a06:2880::/29 list=RU-IPv6 } on-error={}
@@ -7758,6 +7760,7 @@
 :do { add address=109.69.16.0/21 list=RU-IPv4 } on-error={}
 :do { add address=109.69.24.0/21 list=RU-IPv4 } on-error={}
 :do { add address=109.69.72.0/21 list=RU-IPv4 } on-error={}
+:do { add address=109.69.176.0/21 list=RU-IPv4 } on-error={}
 :do { add address=109.70.24.0/21 list=RU-IPv4 } on-error={}
 :do { add address=109.70.75.0/24 list=RU-IPv4 } on-error={}
 :do { add address=109.70.184.0/21 list=RU-IPv4 } on-error={}
@@ -8575,7 +8578,9 @@
 :do { add address=176.109.176.0/20 list=RU-IPv4 } on-error={}
 :do { add address=176.109.224.0/19 list=RU-IPv4 } on-error={}
 :do { add address=176.110.64.0/19 list=RU-IPv4 } on-error={}
-:do { add address=176.110.120.0/22 list=RU-IPv4 } on-error={}
+:do { add address=176.110.120.0/23 list=RU-IPv4 } on-error={}
+:do { add address=176.110.122.0/24 list=RU-IPv4 } on-error={}
+:do { add address=176.110.123.0/24 list=RU-IPv4 } on-error={}
 :do { add address=176.110.127.0/24 list=RU-IPv4 } on-error={}
 :do { add address=176.110.128.0/20 list=RU-IPv4 } on-error={}
 :do { add address=176.110.160.0/19 list=RU-IPv4 } on-error={}
