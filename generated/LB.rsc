@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 05:01:21 UTC
+# Last update: 2026-12-06 04:42:07 UTC
 # Country: LB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LB&v4_format=prefix
 
@@ -282,7 +282,6 @@
 :do { add address=185.156.214.0/24 list=LB-IPv4 } on-error={}
 :do { add address=185.156.215.0/24 list=LB-IPv4 } on-error={}
 :do { add address=185.160.224.0/22 list=LB-IPv4 } on-error={}
-:do { add address=185.164.76.0/22 list=LB-IPv4 } on-error={}
 :do { add address=185.164.104.0/22 list=LB-IPv4 } on-error={}
 :do { add address=185.169.7.0/24 list=LB-IPv4 } on-error={}
 :do { add address=185.171.108.0/22 list=LB-IPv4 } on-error={}
