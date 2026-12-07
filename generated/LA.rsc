@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 05:01:21 UTC
+# Last update: 2026-12-07 04:59:53 UTC
 # Country: LA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LA&v4_format=prefix
 

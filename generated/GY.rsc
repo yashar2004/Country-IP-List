@@ -1,4 +1,4 @@
-# Last update: 2026-12-06 04:42:07 UTC
+# Last update: 2026-12-07 04:59:53 UTC
 # Country: GY
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GY&v4_format=prefix
 
