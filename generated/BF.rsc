@@ -1,4 +1,4 @@
-# Last update: 2026-12-07 04:59:53 UTC
+# Last update: 2026-12-08 08:55:10 UTC
 # Country: BF
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BF&v4_format=prefix
 
