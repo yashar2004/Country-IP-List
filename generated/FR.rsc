@@ -1,4 +1,4 @@
-# Last update: 2026-12-08 08:55:10 UTC
+# Last update: 2026-12-09 08:22:43 UTC
 # Country: FR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FR&v4_format=prefix
 
@@ -3211,7 +3211,6 @@
 :do { add address=163.173.0.0/16 list=FR-IPv4 } on-error={}
 :do { add address=164.1.0.0/21 list=FR-IPv4 } on-error={}
 :do { add address=164.1.8.0/22 list=FR-IPv4 } on-error={}
-:do { add address=164.1.12.0/23 list=FR-IPv4 } on-error={}
 :do { add address=164.1.16.0/20 list=FR-IPv4 } on-error={}
 :do { add address=164.1.32.0/19 list=FR-IPv4 } on-error={}
 :do { add address=164.1.64.0/18 list=FR-IPv4 } on-error={}

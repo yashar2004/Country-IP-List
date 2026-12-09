@@ -1,4 +1,4 @@
-# Last update: 2026-12-08 08:55:10 UTC
+# Last update: 2026-12-09 08:22:43 UTC
 # Country: CZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CZ&v4_format=prefix
 
