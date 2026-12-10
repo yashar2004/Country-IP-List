@@ -1,4 +1,4 @@
-# Last update: 2026-12-09 08:22:43 UTC
+# Last update: 2026-12-10 11:55:11 UTC
 # Country: SE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SE&v4_format=prefix
 
@@ -2693,6 +2693,7 @@
 :do { add address=194.69.8.0/21 list=SE-IPv4 } on-error={}
 :do { add address=194.71.0.0/16 list=SE-IPv4 } on-error={}
 :do { add address=194.76.200.0/22 list=SE-IPv4 } on-error={}
+:do { add address=194.79.16.0/22 list=SE-IPv4 } on-error={}
 :do { add address=194.88.233.0/24 list=SE-IPv4 } on-error={}
 :do { add address=194.88.234.0/23 list=SE-IPv4 } on-error={}
 :do { add address=194.88.254.0/23 list=SE-IPv4 } on-error={}
