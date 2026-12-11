@@ -1,4 +1,4 @@
-# Last update: 2026-12-10 11:55:11 UTC
+# Last update: 2026-12-11 12:39:34 UTC
 # Country: VN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VN&v4_format=prefix
 

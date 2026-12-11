@@ -1,4 +1,4 @@
-# Last update: 2026-12-10 11:55:11 UTC
+# Last update: 2026-12-11 12:39:34 UTC
 # Country: CN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CN&v4_format=prefix
 
@@ -102,6 +102,7 @@
 :do { add address=2001:df7:6600::/48 list=CN-IPv6 } on-error={}
 :do { add address=2001:df7:d940::/48 list=CN-IPv6 } on-error={}
 :do { add address=2001:df7:e580::/48 list=CN-IPv6 } on-error={}
+:do { add address=2001:df7:fd40::/48 list=CN-IPv6 } on-error={}
 :do { add address=2001:e08::/32 list=CN-IPv6 } on-error={}
 :do { add address=2001:e18::/32 list=CN-IPv6 } on-error={}
 :do { add address=2001:e80::/32 list=CN-IPv6 } on-error={}

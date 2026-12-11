@@ -1,4 +1,4 @@
-# Last update: 2026-12-10 11:55:11 UTC
+# Last update: 2026-12-11 12:39:34 UTC
 # Country: ES
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ES&v4_format=prefix
 
@@ -1273,7 +1273,8 @@
 :do { add address=45.148.72.0/22 list=ES-IPv4 } on-error={}
 :do { add address=45.148.84.0/22 list=ES-IPv4 } on-error={}
 :do { add address=45.148.88.0/22 list=ES-IPv4 } on-error={}
-:do { add address=45.148.176.0/22 list=ES-IPv4 } on-error={}
+:do { add address=45.148.176.0/23 list=ES-IPv4 } on-error={}
+:do { add address=45.148.178.0/23 list=ES-IPv4 } on-error={}
 :do { add address=45.148.196.0/22 list=ES-IPv4 } on-error={}
 :do { add address=45.148.220.0/22 list=ES-IPv4 } on-error={}
 :do { add address=45.149.116.0/22 list=ES-IPv4 } on-error={}
