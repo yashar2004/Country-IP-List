@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 12:39:34 UTC
+# Last update: 2026-12-12 12:50:26 UTC
 # Country: IE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IE&v4_format=prefix
 
@@ -438,7 +438,8 @@
 :do { add address=89.35.118.0/24 list=IE-IPv4 } on-error={}
 :do { add address=89.100.0.0/15 list=IE-IPv4 } on-error={}
 :do { add address=89.106.136.0/21 list=IE-IPv4 } on-error={}
-:do { add address=89.124.0.0/22 list=IE-IPv4 } on-error={}
+:do { add address=89.124.0.0/24 list=IE-IPv4 } on-error={}
+:do { add address=89.124.2.0/23 list=IE-IPv4 } on-error={}
 :do { add address=89.124.4.0/22 list=IE-IPv4 } on-error={}
 :do { add address=89.124.240.0/23 list=IE-IPv4 } on-error={}
 :do { add address=89.124.242.0/23 list=IE-IPv4 } on-error={}

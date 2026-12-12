@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 12:39:34 UTC
+# Last update: 2026-12-12 12:50:26 UTC
 # Country: CA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CA&v4_format=prefix
 
@@ -88,6 +88,7 @@
 :do { add address=2602:803::/44 list=CA-IPv6 } on-error={}
 :do { add address=2602:803:7000::/44 list=CA-IPv6 } on-error={}
 :do { add address=2602:803:b000::/44 list=CA-IPv6 } on-error={}
+:do { add address=2602:805:4000::/44 list=CA-IPv6 } on-error={}
 :do { add address=2602:807:4000::/44 list=CA-IPv6 } on-error={}
 :do { add address=2602:808::/44 list=CA-IPv6 } on-error={}
 :do { add address=2602:808:1000::/40 list=CA-IPv6 } on-error={}
@@ -1434,6 +1435,7 @@
 :do { add address=23.168.56.0/24 list=CA-IPv4 } on-error={}
 :do { add address=23.168.196.0/24 list=CA-IPv4 } on-error={}
 :do { add address=23.168.208.0/24 list=CA-IPv4 } on-error={}
+:do { add address=23.168.220.0/24 list=CA-IPv4 } on-error={}
 :do { add address=23.168.248.0/24 list=CA-IPv4 } on-error={}
 :do { add address=23.169.32.0/24 list=CA-IPv4 } on-error={}
 :do { add address=23.170.16.0/24 list=CA-IPv4 } on-error={}

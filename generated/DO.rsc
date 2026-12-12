@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 12:39:34 UTC
+# Last update: 2026-12-12 12:50:26 UTC
 # Country: DO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DO&v4_format=prefix
 
@@ -164,6 +164,7 @@
 :do { add address=2803:aad0::/32 list=DO-IPv6 } on-error={}
 :do { add address=2803:ab00::/32 list=DO-IPv6 } on-error={}
 :do { add address=2803:ab50::/32 list=DO-IPv6 } on-error={}
+:do { add address=2803:acb0::/32 list=DO-IPv6 } on-error={}
 :do { add address=2803:ace0::/32 list=DO-IPv6 } on-error={}
 :do { add address=2803:ad50::/32 list=DO-IPv6 } on-error={}
 :do { add address=2803:ae50::/32 list=DO-IPv6 } on-error={}
