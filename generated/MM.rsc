@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 12:50:26 UTC
+# Last update: 2026-12-13 10:39:52 UTC
 # Country: MM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MM&v4_format=prefix
 
@@ -330,6 +330,7 @@
 :do { add address=123.253.228.0/22 list=MM-IPv4 } on-error={}
 :do { add address=136.228.160.0/20 list=MM-IPv4 } on-error={}
 :do { add address=141.229.160.0/23 list=MM-IPv4 } on-error={}
+:do { add address=141.229.174.0/23 list=MM-IPv4 } on-error={}
 :do { add address=151.158.136.0/23 list=MM-IPv4 } on-error={}
 :do { add address=151.158.146.0/23 list=MM-IPv4 } on-error={}
 :do { add address=151.158.232.0/23 list=MM-IPv4 } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 12:50:26 UTC
+# Last update: 2026-12-13 10:39:52 UTC
 # Country: ER
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ER&v4_format=prefix
 

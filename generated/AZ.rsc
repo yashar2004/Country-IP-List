@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 12:50:26 UTC
+# Last update: 2026-12-13 10:39:52 UTC
 # Country: AZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AZ&v4_format=prefix
 
@@ -76,6 +76,7 @@
 :do { add address=2a13:8700::/29 list=AZ-IPv6 } on-error={}
 :do { add address=2a13:9c80::/29 list=AZ-IPv6 } on-error={}
 :do { add address=2a13:a080::/29 list=AZ-IPv6 } on-error={}
+:do { add address=2a14:3980::/29 list=AZ-IPv6 } on-error={}
 :do { add address=2a14:d380::/29 list=AZ-IPv6 } on-error={}
 :do { add address=2a14:de00::/29 list=AZ-IPv6 } on-error={}
 

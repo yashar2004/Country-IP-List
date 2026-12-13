@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 12:50:26 UTC
+# Last update: 2026-12-13 10:39:52 UTC
 # Country: RU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RU&v4_format=prefix
 
@@ -8111,6 +8111,8 @@
 :do { add address=137.22.157.0/24 list=RU-IPv4 } on-error={}
 :do { add address=137.22.158.0/24 list=RU-IPv4 } on-error={}
 :do { add address=137.22.159.0/24 list=RU-IPv4 } on-error={}
+:do { add address=137.44.128.0/19 list=RU-IPv4 } on-error={}
+:do { add address=137.44.160.0/21 list=RU-IPv4 } on-error={}
 :do { add address=137.44.228.0/22 list=RU-IPv4 } on-error={}
 :do { add address=137.44.232.0/21 list=RU-IPv4 } on-error={}
 :do { add address=137.44.240.0/20 list=RU-IPv4 } on-error={}

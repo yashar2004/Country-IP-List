@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 12:50:26 UTC
+# Last update: 2026-12-13 10:39:52 UTC
 # Country: DK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DK&v4_format=prefix
 
@@ -50,7 +50,6 @@
 :do { add address=2001:67c:1068::/48 list=DK-IPv6 } on-error={}
 :do { add address=2001:67c:11c0::/48 list=DK-IPv6 } on-error={}
 :do { add address=2001:67c:12f8::/48 list=DK-IPv6 } on-error={}
-:do { add address=2001:67c:1310::/48 list=DK-IPv6 } on-error={}
 :do { add address=2001:67c:16a0::/48 list=DK-IPv6 } on-error={}
 :do { add address=2001:67c:16a4::/48 list=DK-IPv6 } on-error={}
 :do { add address=2001:67c:1744::/48 list=DK-IPv6 } on-error={}
@@ -1691,7 +1690,6 @@
 :do { add address=193.201.39.0/24 list=DK-IPv4 } on-error={}
 :do { add address=193.202.19.0/24 list=DK-IPv4 } on-error={}
 :do { add address=193.202.110.0/24 list=DK-IPv4 } on-error={}
-:do { add address=193.203.210.0/23 list=DK-IPv4 } on-error={}
 :do { add address=193.219.16.0/21 list=DK-IPv4 } on-error={}
 :do { add address=193.219.24.0/22 list=DK-IPv4 } on-error={}
 :do { add address=193.219.31.0/24 list=DK-IPv4 } on-error={}
