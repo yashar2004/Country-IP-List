@@ -1,4 +1,4 @@
-# Last update: 2026-12-13 10:39:52 UTC
+# Last update: 2026-12-14 11:23:51 UTC
 # Country: IN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IN&v4_format=prefix
 
@@ -53,6 +53,8 @@
 :do { add address=2001:df0:45c::/48 list=IN-IPv6 } on-error={}
 :do { add address=2001:df0:45d::/48 list=IN-IPv6 } on-error={}
 :do { add address=2001:df0:6c0::/48 list=IN-IPv6 } on-error={}
+:do { add address=2001:df0:760::/48 list=IN-IPv6 } on-error={}
+:do { add address=2001:df0:7a0::/48 list=IN-IPv6 } on-error={}
 :do { add address=2001:df0:8c0::/48 list=IN-IPv6 } on-error={}
 :do { add address=2001:df0:ac0::/48 list=IN-IPv6 } on-error={}
 :do { add address=2001:df0:bc0::/48 list=IN-IPv6 } on-error={}
@@ -10317,6 +10319,7 @@
 :do { add address=141.229.144.0/23 list=IN-IPv4 } on-error={}
 :do { add address=141.229.148.0/23 list=IN-IPv4 } on-error={}
 :do { add address=141.229.150.0/23 list=IN-IPv4 } on-error={}
+:do { add address=141.229.188.0/23 list=IN-IPv4 } on-error={}
 :do { add address=142.79.224.0/19 list=IN-IPv4 } on-error={}
 :do { add address=144.16.0.0/18 list=IN-IPv4 } on-error={}
 :do { add address=144.16.64.0/19 list=IN-IPv4 } on-error={}

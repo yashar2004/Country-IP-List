@@ -1,4 +1,4 @@
-# Last update: 2026-12-13 10:39:52 UTC
+# Last update: 2026-12-14 11:23:51 UTC
 # Country: ME
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ME&v4_format=prefix
 
