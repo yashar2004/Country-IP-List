@@ -1,4 +1,4 @@
-# Last update: 2026-12-14 11:23:51 UTC
+# Last update: 2026-12-15 17:27:00 UTC
 # Country: KW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KW&v4_format=prefix
 
@@ -39,6 +39,7 @@
 :do { add address=2a10:be80::/29 list=KW-IPv6 } on-error={}
 :do { add address=2a11:6240::/29 list=KW-IPv6 } on-error={}
 :do { add address=2a13:3740::/29 list=KW-IPv6 } on-error={}
+:do { add address=2a14:45c0::/32 list=KW-IPv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=KW-IPv4]
 /ip firewall address-list

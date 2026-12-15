@@ -1,4 +1,4 @@
-# Last update: 2026-12-14 11:23:51 UTC
+# Last update: 2026-12-15 17:27:00 UTC
 # Country: NU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NU&v4_format=prefix
 

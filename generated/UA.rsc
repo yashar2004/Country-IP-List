@@ -1,4 +1,4 @@
-# Last update: 2026-12-14 11:23:51 UTC
+# Last update: 2026-12-15 17:27:00 UTC
 # Country: UA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UA&v4_format=prefix
 
@@ -1800,7 +1800,6 @@
 :do { add address=95.133.0.0/18 list=UA-IPv4 } on-error={}
 :do { add address=95.133.64.0/19 list=UA-IPv4 } on-error={}
 :do { add address=95.133.144.0/22 list=UA-IPv4 } on-error={}
-:do { add address=95.133.156.0/22 list=UA-IPv4 } on-error={}
 :do { add address=95.133.174.0/23 list=UA-IPv4 } on-error={}
 :do { add address=95.133.176.0/20 list=UA-IPv4 } on-error={}
 :do { add address=95.133.208.0/20 list=UA-IPv4 } on-error={}

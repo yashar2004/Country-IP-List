@@ -1,4 +1,4 @@
-# Last update: 2026-12-14 11:23:51 UTC
+# Last update: 2026-12-15 17:27:00 UTC
 # Country: BE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BE&v4_format=prefix
 
@@ -631,6 +631,7 @@
 :do { add address=93.95.48.0/21 list=BE-IPv4 } on-error={}
 :do { add address=93.115.9.0/24 list=BE-IPv4 } on-error={}
 :do { add address=93.115.168.0/23 list=BE-IPv4 } on-error={}
+:do { add address=93.123.116.0/24 list=BE-IPv4 } on-error={}
 :do { add address=93.190.122.0/24 list=BE-IPv4 } on-error={}
 :do { add address=94.72.64.0/19 list=BE-IPv4 } on-error={}
 :do { add address=94.100.112.0/20 list=BE-IPv4 } on-error={}
