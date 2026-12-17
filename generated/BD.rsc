@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 10:29:36 UTC
+# Last update: 2026-12-17 03:48:27 UTC
 # Country: BD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BD&v4_format=prefix
 
@@ -13,6 +13,7 @@
 :do { add address=2001:df0:640::/48 list=BD-IPv6 } on-error={}
 :do { add address=2001:df0:740::/48 list=BD-IPv6 } on-error={}
 :do { add address=2001:df0:7c0::/48 list=BD-IPv6 } on-error={}
+:do { add address=2001:df0:8a0::/48 list=BD-IPv6 } on-error={}
 :do { add address=2001:df0:b40::/48 list=BD-IPv6 } on-error={}
 :do { add address=2001:df0:c40::/48 list=BD-IPv6 } on-error={}
 :do { add address=2001:df0:f80::/48 list=BD-IPv6 } on-error={}
@@ -3936,6 +3937,7 @@
 :do { add address=192.144.80.0/22 list=BD-IPv4 } on-error={}
 :do { add address=192.144.86.0/23 list=BD-IPv4 } on-error={}
 :do { add address=192.144.88.0/22 list=BD-IPv4 } on-error={}
+:do { add address=192.152.197.0/24 list=BD-IPv4 } on-error={}
 :do { add address=192.232.58.0/23 list=BD-IPv4 } on-error={}
 :do { add address=192.232.60.0/23 list=BD-IPv4 } on-error={}
 :do { add address=192.232.62.0/23 list=BD-IPv4 } on-error={}

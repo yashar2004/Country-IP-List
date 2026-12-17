@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 10:29:36 UTC
+# Last update: 2026-12-17 03:48:27 UTC
 # Country: SV
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SV&v4_format=prefix
 
@@ -42,6 +42,7 @@
 :do { add address=2803:d2e0::/32 list=SV-IPv6 } on-error={}
 :do { add address=2803:d3a0::/32 list=SV-IPv6 } on-error={}
 :do { add address=2803:d640::/32 list=SV-IPv6 } on-error={}
+:do { add address=2803:dcb0::/32 list=SV-IPv6 } on-error={}
 :do { add address=2803:dde0::/32 list=SV-IPv6 } on-error={}
 :do { add address=2803:df00::/32 list=SV-IPv6 } on-error={}
 :do { add address=2803:e6c0::/32 list=SV-IPv6 } on-error={}

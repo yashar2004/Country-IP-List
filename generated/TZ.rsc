@@ -1,4 +1,4 @@
-# Last update: 2026-12-15 17:27:00 UTC
+# Last update: 2026-12-17 03:48:27 UTC
 # Country: TZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TZ&v4_format=prefix
 

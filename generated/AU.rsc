@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 10:29:36 UTC
+# Last update: 2026-12-17 03:48:27 UTC
 # Country: AU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AU&v4_format=prefix
 
@@ -7575,6 +7575,7 @@
 :do { add address=192.150.236.0/23 list=AU-IPv4 } on-error={}
 :do { add address=192.150.246.0/24 list=AU-IPv4 } on-error={}
 :do { add address=192.156.153.0/24 list=AU-IPv4 } on-error={}
+:do { add address=192.156.155.0/24 list=AU-IPv4 } on-error={}
 :do { add address=192.160.16.0/24 list=AU-IPv4 } on-error={}
 :do { add address=192.160.71.0/24 list=AU-IPv4 } on-error={}
 :do { add address=192.160.169.0/24 list=AU-IPv4 } on-error={}
