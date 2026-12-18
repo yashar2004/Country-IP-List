@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 03:48:27 UTC
+# Last update: 2026-12-18 03:01:40 UTC
 # Country: GE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GE&v4_format=prefix
 
@@ -9,8 +9,7 @@
 :do { add address=2001:7f8:14c::/48 list=GE-IPv6 } on-error={}
 :do { add address=2001:3940::/29 list=GE-IPv6 } on-error={}
 :do { add address=2001:3d40::/29 list=GE-IPv6 } on-error={}
-:do { add address=2a00:1e68::/30 list=GE-IPv6 } on-error={}
-:do { add address=2a00:1e6c::/30 list=GE-IPv6 } on-error={}
+:do { add address=2a00:1e68::/29 list=GE-IPv6 } on-error={}
 :do { add address=2a00:e8c0::/29 list=GE-IPv6 } on-error={}
 :do { add address=2a00:f2e0::/32 list=GE-IPv6 } on-error={}
 :do { add address=2a01:47a0::/32 list=GE-IPv6 } on-error={}

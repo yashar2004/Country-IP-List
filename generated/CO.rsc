@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 03:48:27 UTC
+# Last update: 2026-12-18 03:01:40 UTC
 # Country: CO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CO&v4_format=prefix
 
@@ -593,6 +593,7 @@
 :do { add address=2803:7f10::/32 list=CO-IPv6 } on-error={}
 :do { add address=2803:7f30::/32 list=CO-IPv6 } on-error={}
 :do { add address=2803:8290::/32 list=CO-IPv6 } on-error={}
+:do { add address=2803:82b0::/32 list=CO-IPv6 } on-error={}
 :do { add address=2803:8340::/32 list=CO-IPv6 } on-error={}
 :do { add address=2803:8400::/32 list=CO-IPv6 } on-error={}
 :do { add address=2803:8450::/32 list=CO-IPv6 } on-error={}

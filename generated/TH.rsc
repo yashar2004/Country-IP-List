@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 03:48:27 UTC
+# Last update: 2026-12-18 03:01:40 UTC
 # Country: TH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TH&v4_format=prefix
 
@@ -752,7 +752,6 @@
 :do { add address=103.255.13.0/24 list=TH-IPv4 } on-error={}
 :do { add address=103.255.198.0/24 list=TH-IPv4 } on-error={}
 :do { add address=106.0.128.0/17 list=TH-IPv4 } on-error={}
-:do { add address=110.34.128.0/17 list=TH-IPv4 } on-error={}
 :do { add address=110.49.0.0/16 list=TH-IPv4 } on-error={}
 :do { add address=110.76.152.0/22 list=TH-IPv4 } on-error={}
 :do { add address=110.77.128.0/17 list=TH-IPv4 } on-error={}

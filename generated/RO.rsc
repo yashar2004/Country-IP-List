@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 03:48:27 UTC
+# Last update: 2026-12-18 03:01:40 UTC
 # Country: RO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RO&v4_format=prefix
 
@@ -1907,6 +1907,7 @@
 :do { add address=165.78.0.0/16 list=RO-IPv4 } on-error={}
 :do { add address=171.22.36.0/22 list=RO-IPv4 } on-error={}
 :do { add address=171.25.223.0/24 list=RO-IPv4 } on-error={}
+:do { add address=174.128.216.0/22 list=RO-IPv4 } on-error={}
 :do { add address=176.10.80.0/24 list=RO-IPv4 } on-error={}
 :do { add address=176.10.84.0/24 list=RO-IPv4 } on-error={}
 :do { add address=176.10.87.0/24 list=RO-IPv4 } on-error={}

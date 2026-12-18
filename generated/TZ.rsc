@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 03:48:27 UTC
+# Last update: 2026-12-18 03:01:40 UTC
 # Country: TZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TZ&v4_format=prefix
 
@@ -27,6 +27,7 @@
 :do { add address=2001:43fc:1800::/48 list=TZ-IPv6 } on-error={}
 :do { add address=2001:43fc:2000::/48 list=TZ-IPv6 } on-error={}
 :do { add address=2001:43fc:3800::/48 list=TZ-IPv6 } on-error={}
+:do { add address=2001:43fc:d800::/48 list=TZ-IPv6 } on-error={}
 :do { add address=2001:43fd:6800::/48 list=TZ-IPv6 } on-error={}
 :do { add address=2001:43fd:e000::/48 list=TZ-IPv6 } on-error={}
 :do { add address=2001:43fe:b000::/48 list=TZ-IPv6 } on-error={}
