@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 03:01:40 UTC
+# Last update: 2026-12-19 02:57:46 UTC
 # Country: NZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NZ&v4_format=prefix
 
@@ -1152,6 +1152,7 @@
 :do { add address=157.20.64.0/24 list=NZ-IPv4 } on-error={}
 :do { add address=157.85.112.0/20 list=NZ-IPv4 } on-error={}
 :do { add address=157.119.60.0/22 list=NZ-IPv4 } on-error={}
+:do { add address=157.173.64.0/23 list=NZ-IPv4 } on-error={}
 :do { add address=158.120.80.0/21 list=NZ-IPv4 } on-error={}
 :do { add address=158.140.224.0/20 list=NZ-IPv4 } on-error={}
 :do { add address=158.140.240.0/21 list=NZ-IPv4 } on-error={}

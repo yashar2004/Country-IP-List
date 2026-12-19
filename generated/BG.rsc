@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 03:01:40 UTC
+# Last update: 2026-12-19 02:57:46 UTC
 # Country: BG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BG&v4_format=prefix
 
@@ -265,6 +265,7 @@
 :do { add address=2a14:2980::/29 list=BG-IPv6 } on-error={}
 :do { add address=2a14:3200::/32 list=BG-IPv6 } on-error={}
 :do { add address=2a14:44c0::/29 list=BG-IPv6 } on-error={}
+:do { add address=2a14:5600::/29 list=BG-IPv6 } on-error={}
 :do { add address=2a14:6600::/29 list=BG-IPv6 } on-error={}
 :do { add address=2a14:cd00::/29 list=BG-IPv6 } on-error={}
 :do { add address=2a14:e100::/30 list=BG-IPv6 } on-error={}
