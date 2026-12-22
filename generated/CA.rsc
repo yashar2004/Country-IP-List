@@ -1,4 +1,4 @@
-# Last update: 2026-12-21 02:58:27 UTC
+# Last update: 2026-12-22 04:43:57 UTC
 # Country: CA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CA&v4_format=prefix
 
