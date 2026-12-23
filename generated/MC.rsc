@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 04:43:57 UTC
+# Last update: 2026-12-23 03:54:58 UTC
 # Country: MC
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MC&v4_format=prefix
 

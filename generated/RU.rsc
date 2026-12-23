@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 04:43:57 UTC
+# Last update: 2026-12-23 03:54:58 UTC
 # Country: RU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RU&v4_format=prefix
 
@@ -173,7 +173,6 @@
 :do { add address=2001:67c:f98::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:fa0::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:fb0::/48 list=RU-IPv6 } on-error={}
-:do { add address=2001:67c:fb4::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:fcc::/48 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:1008::/47 list=RU-IPv6 } on-error={}
 :do { add address=2001:67c:107c::/48 list=RU-IPv6 } on-error={}
@@ -8353,7 +8352,8 @@
 :do { add address=159.194.200.0/21 list=RU-IPv4 } on-error={}
 :do { add address=159.194.208.0/20 list=RU-IPv4 } on-error={}
 :do { add address=159.194.224.0/19 list=RU-IPv4 } on-error={}
-:do { add address=159.200.0.0/18 list=RU-IPv4 } on-error={}
+:do { add address=159.200.0.0/19 list=RU-IPv4 } on-error={}
+:do { add address=159.200.32.0/19 list=RU-IPv4 } on-error={}
 :do { add address=159.200.80.0/21 list=RU-IPv4 } on-error={}
 :do { add address=159.200.88.0/21 list=RU-IPv4 } on-error={}
 :do { add address=159.200.128.0/18 list=RU-IPv4 } on-error={}
