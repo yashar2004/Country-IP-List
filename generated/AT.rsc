@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 03:54:58 UTC
+# Last update: 2026-12-24 03:58:30 UTC
 # Country: AT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AT&v4_format=prefix
 
@@ -44,6 +44,8 @@
 :do { add address=2001:678:133c::/48 list=AT-IPv6 } on-error={}
 :do { add address=2001:678:1404::/48 list=AT-IPv6 } on-error={}
 :do { add address=2001:678:1438::/48 list=AT-IPv6 } on-error={}
+:do { add address=2001:678:1494::/48 list=AT-IPv6 } on-error={}
+:do { add address=2001:678:1498::/48 list=AT-IPv6 } on-error={}
 :do { add address=2001:67c:4c::/48 list=AT-IPv6 } on-error={}
 :do { add address=2001:67c:98::/48 list=AT-IPv6 } on-error={}
 :do { add address=2001:67c:ac::/48 list=AT-IPv6 } on-error={}
@@ -213,7 +215,6 @@
 :do { add address=2a00:11c0::/32 list=AT-IPv6 } on-error={}
 :do { add address=2a00:11d0::/32 list=AT-IPv6 } on-error={}
 :do { add address=2a00:12e0::/32 list=AT-IPv6 } on-error={}
-:do { add address=2a00:1498::/32 list=AT-IPv6 } on-error={}
 :do { add address=2a00:1510::/32 list=AT-IPv6 } on-error={}
 :do { add address=2a00:15c0::/29 list=AT-IPv6 } on-error={}
 :do { add address=2a00:1610::/29 list=AT-IPv6 } on-error={}

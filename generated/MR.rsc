@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 03:54:58 UTC
+# Last update: 2026-12-24 03:58:30 UTC
 # Country: MR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MR&v4_format=prefix
 

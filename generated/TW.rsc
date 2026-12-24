@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 03:54:58 UTC
+# Last update: 2026-12-24 03:58:30 UTC
 # Country: TW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TW&v4_format=prefix
 
@@ -176,7 +176,6 @@
 :do { add address=2402:4d20::/32 list=TW-IPv6 } on-error={}
 :do { add address=2402:4de0::/32 list=TW-IPv6 } on-error={}
 :do { add address=2402:4f20::/32 list=TW-IPv6 } on-error={}
-:do { add address=2402:55a0::/32 list=TW-IPv6 } on-error={}
 :do { add address=2402:5ca0::/32 list=TW-IPv6 } on-error={}
 :do { add address=2402:5da0::/32 list=TW-IPv6 } on-error={}
 :do { add address=2402:6420::/32 list=TW-IPv6 } on-error={}
@@ -986,7 +985,6 @@
 :do { add address=163.61.124.0/23 list=TW-IPv4 } on-error={}
 :do { add address=163.61.184.0/23 list=TW-IPv4 } on-error={}
 :do { add address=163.128.76.0/23 list=TW-IPv4 } on-error={}
-:do { add address=163.128.120.0/23 list=TW-IPv4 } on-error={}
 :do { add address=163.128.172.0/23 list=TW-IPv4 } on-error={}
 :do { add address=163.128.192.0/23 list=TW-IPv4 } on-error={}
 :do { add address=163.223.248.0/23 list=TW-IPv4 } on-error={}
