@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 03:58:30 UTC
+# Last update: 2026-12-25 03:44:31 UTC
 # Country: NP
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NP&v4_format=prefix
 
@@ -388,6 +388,7 @@
 :do { add address=141.229.18.0/23 list=NP-IPv4 } on-error={}
 :do { add address=141.229.128.0/23 list=NP-IPv4 } on-error={}
 :do { add address=141.229.164.0/23 list=NP-IPv4 } on-error={}
+:do { add address=141.229.236.0/23 list=NP-IPv4 } on-error={}
 :do { add address=144.79.238.0/23 list=NP-IPv4 } on-error={}
 :do { add address=150.107.106.0/23 list=NP-IPv4 } on-error={}
 :do { add address=150.107.204.0/22 list=NP-IPv4 } on-error={}

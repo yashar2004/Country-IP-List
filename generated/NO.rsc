@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 03:58:30 UTC
+# Last update: 2026-12-25 03:44:31 UTC
 # Country: NO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NO&v4_format=prefix
 
@@ -463,6 +463,7 @@
 :do { add address=2a14:9980::/29 list=NO-IPv6 } on-error={}
 :do { add address=2a14:9a80::/29 list=NO-IPv6 } on-error={}
 :do { add address=2a14:9c80::/29 list=NO-IPv6 } on-error={}
+:do { add address=2a14:b380::/29 list=NO-IPv6 } on-error={}
 :do { add address=2a14:b580::/29 list=NO-IPv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=NO-IPv4]

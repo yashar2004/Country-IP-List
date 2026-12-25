@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 03:58:30 UTC
+# Last update: 2026-12-25 03:44:31 UTC
 # Country: PH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PH&v4_format=prefix
 
@@ -1130,6 +1130,7 @@
 :do { add address=192.188.174.0/24 list=PH-IPv4 } on-error={}
 :do { add address=192.189.223.0/24 list=PH-IPv4 } on-error={}
 :do { add address=192.197.189.0/24 list=PH-IPv4 } on-error={}
+:do { add address=192.206.102.0/24 list=PH-IPv4 } on-error={}
 :do { add address=192.227.1.0/24 list=PH-IPv4 } on-error={}
 :do { add address=192.227.2.0/23 list=PH-IPv4 } on-error={}
 :do { add address=192.227.4.0/22 list=PH-IPv4 } on-error={}
