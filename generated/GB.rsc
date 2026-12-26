@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 03:44:31 UTC
+# Last update: 2026-12-26 03:42:30 UTC
 # Country: GB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GB&v4_format=prefix
 
@@ -336,7 +336,7 @@
 :do { add address=2405:fb80::/32 list=GB-IPv6 } on-error={}
 :do { add address=2406:740::/32 list=GB-IPv6 } on-error={}
 :do { add address=2407:1880::/32 list=GB-IPv6 } on-error={}
-:do { add address=2602:f73a::/36 list=GB-IPv6 } on-error={}
+:do { add address=2602:f73a::/40 list=GB-IPv6 } on-error={}
 :do { add address=2602:f753::/36 list=GB-IPv6 } on-error={}
 :do { add address=2605:8940::/32 list=GB-IPv6 } on-error={}
 :do { add address=2620:0:300::/48 list=GB-IPv6 } on-error={}
@@ -2008,7 +2008,6 @@
 :do { add address=2a14:67c0::/29 list=GB-IPv6 } on-error={}
 :do { add address=2a14:6cc0::/29 list=GB-IPv6 } on-error={}
 :do { add address=2a14:7140::/29 list=GB-IPv6 } on-error={}
-:do { add address=2a14:75c0::/29 list=GB-IPv6 } on-error={}
 :do { add address=2a14:7640::/29 list=GB-IPv6 } on-error={}
 :do { add address=2a14:7980::/29 list=GB-IPv6 } on-error={}
 :do { add address=2a14:8580::/29 list=GB-IPv6 } on-error={}
@@ -10751,7 +10750,6 @@
 :do { add address=212.46.152.0/22 list=GB-IPv4 } on-error={}
 :do { add address=212.46.156.0/23 list=GB-IPv4 } on-error={}
 :do { add address=212.46.158.0/24 list=GB-IPv4 } on-error={}
-:do { add address=212.47.34.0/24 list=GB-IPv4 } on-error={}
 :do { add address=212.47.42.0/24 list=GB-IPv4 } on-error={}
 :do { add address=212.47.43.0/24 list=GB-IPv4 } on-error={}
 :do { add address=212.47.52.0/24 list=GB-IPv4 } on-error={}
